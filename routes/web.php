@@ -27,3 +27,12 @@ Route::middleware(['auth'])->group(function () {
     Route::post('/rankings', [RankingController::class, 'store'])->name('rankings.store');
     Route::delete('/rankings/reset', [RankingController::class, 'reset'])->name('rankings.reset');
 });
+
+Route::get('/fix-liveries', function () {
+    foreach (\App\Models\Team::all() as $team) {
+        // Gagawin nitong lowercase at lalagyan ng underscore (ex: "Red Bull Racing" -> "red_bull_racing.png")
+        $filename = strtolower(str_replace(' ', '_', $team->name)) . '.jpg';
+        $team->update(['livery_image_path' => 'liveries/' . $filename]);
+    }
+    return "Database fixed! Pwede mo na i-refresh ang rankings page mo.";
+});
