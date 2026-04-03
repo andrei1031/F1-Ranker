@@ -1,3 +1,42 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* F1 Global Overrides */
+@layer base {
+  body {
+    @apply bg-f1-dark text-white font-rajdhani antialiased;
+  }
+  
+  .f1-title {
+    @apply font-teko tracking-widest uppercase font-black;
+  }
+  
+  .f1-card {
+    @apply relative bg-gradient-to-br from-f1-panel/95 to-f1-dark/95 border border-white/5 rounded-3xl p-6 md:p-8 overflow-hidden transform -skew-x-3 hover:-translate-y-2 transition-all duration-500 shadow-2xl hover:shadow-f1-card backdrop-blur-xl before:absolute before:inset-0 before:bg-gradient-to-b before:from-transparent before:to-white/5 before:opacity-0 hover:before:opacity-100;
+  }
+  
+  .f1-card-inner {
+    @apply transform skew-x-3 relative z-10;
+  }
+  
+  .rank-number {
+    @apply font-teko text-4xl leading-none bg-gradient-to-b from-white to-gray-400 bg-clip-text text-transparent opacity-80;
+  }
+}
+
+/* Custom Scrollbar */
+@layer components {
+  ::-webkit-scrollbar {
+    @apply w-2 h-2 bg-f1-dark/50 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-f1-panel/50 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-600 hover:bg-f1-red-500 rounded-full transition-colors;
+  }
+}
+

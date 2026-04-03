@@ -1,4 +1,4 @@
-<x-app-layout>
+-<x-app-layout>
     <x-slot name="header">
         <h2
             class="f1-title text-5xl font-black text-red-400 drop-shadow-[0_0_20px_rgba(220,38,38,0.8)] tracking-wider leading-tight !important">
@@ -23,14 +23,13 @@
                     Telemetry predictions auto-saved • 2026 Grid ready</p>
             </div>
             <div class="flex gap-3">
-                <a href="{{ route('rankings.index') }}"
-                    class="px-8 py-4 bg-gradient-to-r from-red-600 to-red-800 hover:from-red-500 hover:to-red-700 text-white font-bold rounded-2xl text-xl uppercase tracking-wide shadow-2xl hover:shadow-red-500/50 transform hover:scale-105 transition-all duration-300 border-0">
+                <x-f1-button as="a" href="{{ route('rankings.index') }}" class="text-xl px-10 py-4">
                     RANK NOW
-                </a>
-                <a href="{{ route('profile.edit') }}"
-                    class="px-6 py-4 bg-black/50 hover:bg-gray-800 border border-gray-700 text-gray-300 hover:text-white font-bold rounded-xl text-sm uppercase tracking-wide shadow-lg hover:shadow-xl transition-all duration-300">
+                </x-f1-button>
+                <x-f1-button variant="secondary" as="a" href="{{ route('profile.edit') }}"
+                    class="text-sm px-8 py-3 bg-f1-panel/80 hover:bg-gray-800 border border-gray-600/50">
                     Profile
-                </a>
+                </x-f1-button>
             </div>
         </div>
 

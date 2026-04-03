@@ -53,8 +53,7 @@
         </div>
 
         <div class="flex items-center gap-4">
-            <x-primary-button
-                class="bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-400 hover:to-red-400 px-8 py-3 rounded-xl font-bold shadow-lg">Save</x-primary-button>
+            <x-f1-button>Save Telemetry</x-f1-button>
 
             @if (session('status') === 'profile-updated')
                 <p x-data="{ show: true }" x-show="show" x-transition x-init="setTimeout(() => show = false, 2000)"

@@ -1,10 +1,26 @@
-# F1 Ranker - Fix Empty Rankings Task
+# F1 Ranker Design Revamp - TODO
 
-## Plan Breakdown:
+## Completed: 8/8
 
-1. [ ] Run migrations fresh and seed database (`php artisan migrate:fresh --seed`)
-2. [ ] Verify teams created (`php artisan tinker` -> `App\\Models\\Team::count()`)
-3. [ ] Test rankings page shows 11 teams
-4. [ ] Login test user and test drag-drop ranking save
+### 1. [x] Enhance Tailwind Config (F1 theme: colors, fonts, shadows)
 
-Current step: 1/4
+### 2. [x] Polish Navigation.blade.php (add links, F1 states)
+
+### 3. [x] Update Guest Layout (add f1-bg/logo)
+
+### 4. [x] Create F1 Components (f1-button, f1-card)
+
+### 5. [x] Global Polish: app.css custom utilities
+
+### 6. [x] Profile/Auth consistency (glassmorphism)
+
+### 7. [x] Rankings/Dashboard tweaks (spinners, skew)
+
+### 8. [x] Test & Optimize (npm run dev, responsive, perf)
+
+**Post-Completion**:
+
+- `npm run dev && php artisan view:clear`
+- Test: /dashboard, /rankings drag-drop/modals
+- `php artisan db:seed --class=TeamSeeder`
+- attempt_completion
